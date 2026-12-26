@@ -999,16 +999,16 @@ wheels = [
 
 [[package]]
 name = "xdsl"
-version = "0.76.0"
+version = "0.81.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "immutabledict" },
     { name = "ordered-set" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/59/0874d958a07c1660e4e851a209e2cc884d768193122616193c468089f26c/xdsl-0.76.0.tar.gz", hash = "sha256:c2ddf469fc64473222bc2b1cdc0d6f102852c97fa36985ebc5d671107f99d54c", size = 4357222, upload-time = "2026-11-13T16:02:16.109Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e1/1b/28fa2cae0c32d33dbe19d98cdd1ffea19713d09014625831f786f66ebb4c/xdsl-0.81.0.tar.gz", hash = "sha256:5929f18bcab488b250fdf9dbbee97878658de8425b2cc64778f593f6d00ac40d", size = 4397384, upload-time = "2026-12-25T18:19:49.896Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e0/96/de984238aa15718aa0b508f6e65869d853850181ef214dc6dfe369a4d71f/xdsl-0.76.0-py3-none-any.whl", hash = "sha256:f15ce279d4f350920653aef6a4eddbe5ebed1089a9d8d0e394dadef13df92f04", size = 4646568, upload-time = "2026-11-13T16:02:14.355Z" },
+    { url = "https://files.pythonhosted.org/packages/af/e2/9b298b8ba6017c3e5270f5a5f10a540f9717ed6f8a3895231f26eaa2afaf/xdsl-0.81.0-py3-none-any.whl", hash = "sha256:4eede6537e761188bda994a6922a55ca0328d42c6b95e976e6bb58169bb0be1f", size = 4704070, upload-time = "2026-12-25T18:19:48.373Z" },
 ]
 
 [[package]]
@@ -1049,7 +1049,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = "<9.3" },
     { name = "torch", specifier = "==2.16.0" },
     { name = "torch-mlir", specifier = "==20261101" },
-    { name = "xdsl", specifier = "~=0.76.0" },
+    { name = "xdsl", specifier = "~=0.81.0" },
 ]
 provides-extras = ["dev"]
 
